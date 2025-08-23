@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Define here the models for your scraped items
 #
 # See documentation in:
@@ -27,3 +28,17 @@ class CitacaoItem(scrapy.Item):
     )
  
 
+=======
+# Define here the models for your scraped items
+#
+# See documentation in:
+# https://docs.scrapy.org/en/latest/topics/items.html
+
+import scrapy
+
+
+class VarredorDeSitesItem(scrapy.Item):
+    # define the fields for your item here like:
+    # name = scrapy.Field()
+    pass
+>>>>>>> 4529f67fbe0e19b2116f539b47b96ea81f77e985
