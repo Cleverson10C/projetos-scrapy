@@ -1,42 +1,37 @@
 # Varredor de Sites com Scrapy
 
-Este projeto utiliza o framework Scrapy para realizar scraping de sites, coletando citações e informações de páginas como [Goodreads](https://www.goodreads.com/quotes) e [Quotes to Scrape](https://quotes.toscrape.com/).
+Este projeto utiliza o framework Scrapy para coletar dados de sites como Goodreads e Quotes to Scrape, extraindo citações, autores e tags.
 
-## Estrutura
+## Estrutura do Projeto
 
-- `varredor_de_sites/spiders/`: Contém os spiders do projeto, como `goodreads.py`.
-- `items.py`: Define os modelos de dados (ex: `CitacaoItem`).
-- `scrapy.cfg`: Arquivo de configuração do projeto Scrapy.
+- `spiders/` — Contém os spiders (robôs de coleta) como `goodreads.py` e `proxynet.py`.
+- `items.py` — Define os modelos de dados para os itens coletados.
+- `scrapy.cfg` — Arquivo de configuração do Scrapy.
 
-## Como executar
+## Como usar
 
-1. **Instale as dependências**  
-   Recomendado usar um ambiente virtual:
+1. Instale o Scrapy:
    ```sh
    pip install scrapy
    ```
 
-2. **Execute um spider**  
-   Na raiz do projeto (onde está o `scrapy.cfg`), rode:
+2. Execute um spider:
    ```sh
    scrapy crawl quotebot -o resultados.csv
    ```
-   Isso irá salvar os dados coletados em um arquivo CSV.
+   O arquivo `resultados.csv` será gerado com os dados coletados.
 
-3. **Listar spiders disponíveis**
+3. Para listar os spiders disponíveis:
    ```sh
    scrapy list
    ```
 
-## Exemplo de uso
+## Requisitos
 
-O spider `quotebot` coleta citações do Goodreads, incluindo frase, autor e tags, navegando por múltiplas páginas automaticamente.
+- Python 3.7 ou superior
+- Scrapy
 
 ## Observações
 
 - Os spiders podem ser adaptados para outros sites.
-- Os dados podem ser exportados em outros formatos (`json`, `xml`, etc).
-
-## Requisitos
-
-- Python 3.7+
+- Os dados podem ser exportados em formatos como CSV, JSON, XML, etc.
