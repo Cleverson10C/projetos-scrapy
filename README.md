@@ -18,9 +18,25 @@ O Scrapy gerencia as requisições e os seletores XPath identificam os elementos
 
 ## 🗂️ Estrutura do projeto
 
-- `spiders/` — Contém os spiders (robôs de coleta) como `goodreads.py` e `proxynet.py`.
-- `items.py` — Define os modelos de dados para os itens coletados.
-- `scrapy.cfg` — Arquivo de configuração do Scrapy.
+```text
+projetos-scrapy/
+├── varredor_de_sites/              # Diretório de execução do Scrapy e resultados de exemplo
+│   ├── scrapy.cfg                  # Configuração do projeto Scrapy
+│   ├── frases.csv                  # Exemplo de exportação das citações em CSV
+│   ├── frases.json                 # Exemplo de exportação das citações em JSON
+│   ├── frases.xml                  # Exemplo de exportação das citações em XML
+│   ├── tabela.csv                  # Exemplo de exportação dos dados tabulares
+│   └── varredor_de_sites/          # Pacote Python da aplicação
+│       ├── items.py                # Define os campos dos itens coletados
+│       ├── settings.py             # Configura o comportamento do Scrapy
+│       ├── pipelines.py            # Estrutura para processamento dos itens coletados
+│       ├── middlewares.py          # Estrutura para interceptar requisições e respostas
+│       └── spiders/                # Coletores de exemplo
+│           ├── goodreads.py        # Coleta citações, autores e tags do Goodreads
+│           ├── proxynet.py         # Extrai dados de uma tabela HTML
+│           └── quotsestoscrape.py  # Demonstra a navegação entre páginas no Quotes to Scrape
+└── README.md                       # Documentação do projeto
+```
 
 ## 🚀 Como executar
 
