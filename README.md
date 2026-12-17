@@ -5,7 +5,16 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto utiliza o framework Scrapy para coletar dados de sites como Goodreads e Quotes to Scrape, extraindo citações, autores e tags.
+O projeto **Coleta de Dados com Scrapy** reúne exemplos de como percorrer páginas e transformar conteúdo HTML em registros que podem ser exportados para análise.
+
+### Como funciona na prática
+
+1. Execute o spider de citações do Goodreads para coletar texto, autoria e tags. Ele segue os links para as próximas páginas quando disponíveis.
+2. O repositório também traz um exemplo de leitura de tabelas e outro focado em seguir links de paginação no Quotes to Scrape.
+
+### Como o projeto é construído
+
+O Scrapy gerencia as requisições e os seletores XPath identificam os elementos de cada página. O spider do Goodreads usa `ItemLoader` para montar os registros e pode exportá-los em CSV.
 
 ## 🗂️ Estrutura do projeto
 
